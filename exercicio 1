@@ -1,0 +1,8 @@
+public class Exemplo{
+   public static void main(String[]  args){
+       int idade =15;
+          System.out.println("Ludyelle");
+         System.out.println("idade");
+         System.out.println("mario covas"); 
+   }    
+}   
